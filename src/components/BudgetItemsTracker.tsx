@@ -60,7 +60,7 @@ export const BudgetItemsTracker = () => {
   });
   const { toast } = useToast();
 
-  const categories = ['Marriage at Mahal', 'Reception at Mahal', 'Engagement', 'Home Setup'];
+  const categories = ['Marriage at Mahal', 'Reception at Mahal', 'Engagement', 'Home Setup', 'Honeymoon'];
   const statusOptions = ['planned', 'pending', 'paid'];
 
   useEffect(() => {
